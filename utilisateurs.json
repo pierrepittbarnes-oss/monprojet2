@@ -1,0 +1,20 @@
+[
+    {
+        "nom": "Anne lory",
+        "email": "adrienannelorynedjee@gmail.com",
+        "motdepasse": "$2y$10$LzchKiZrLwDwq5AROI0HeO4iEgHNO2fD6smMF7UPc.LjCzxtl9Q56",
+        "nom_profil": ""
+    },
+    {
+        "nom": "Anne cassie",
+        "email": "annecassie07@gmail.com",
+        "motdepasse": "$2y$10$c2rHFmjmRVXQUDvjAqjD2uRxENdQgYVIeGzCNA2h5u6.YMGUMk2iK",
+        "nom_profil": "cassie"
+    },
+    {
+        "nom": "Pittbarnes",
+        "email": "pierrepittbarnes@gmail.com",
+        "motdepasse": "$2y$10$zXSgdlpxheQ4hoVJe.f8aeaQNGq\/NHt2lSSbVwq7jWzEM5VhqW7KS",
+        "nom_profil": ""
+    }
+]

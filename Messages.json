@@ -1,0 +1,7 @@
+[
+    {
+        "expediteur": "utilisateurs connecte",
+        "destinataire": "email choisi dans utilisateurs.json",
+        "message": "ben on se retrouve"
+    }
+]

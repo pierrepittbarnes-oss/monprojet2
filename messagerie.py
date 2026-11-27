@@ -1,0 +1,90 @@
+from flask import Flask, request
+import json
+from pathlib import Path
+from datetime import datetime
+app = Flask(__name__)
+dossier = Path(__file__).parent
+
+@app.route("/", methods=["GET", "POST"])
+def messagerie():
+    expediteur = request.args.get("email", "")
+    
+    with open(dossier / "utilisateurs.json", encoding="utf-8") as f:
+        utilisateurs = json.load(f)
+        
+    if request.method == "POST":
+        destinataire = request.form["destinataire"]
+        message = request.form["message"]
+        
+        fichier = dossier / "messages.json"
+        if fichier.exists():
+            with open(fichier, encoding="utf-8") as f:
+                messages = json.load(f)
+        else:
+            messages = []
+            
+        messages = messages + [{
+            "expediteur": expediteur,
+            "destinataire": destinataire,
+            "message": message, 
+            "date": datetime.now().strftime("%d-%m-%Y %H:%M:%S")
+        }]
+        
+        with open(fichier, "w", encoding="utf-8") as f:
+            json.dump(messages, f, indent=4, ensure_ascii=False)
+        print("Message enregistre :", expediteur, "_>", destinataire, "|", message, "|", messages[-1]["date"])
+        return "Message enregistre"
+    fichier = dossier / "messages.json"
+    
+    if fichier.exists():
+        with open(fichier, "r", encoding="utf-8") as f:
+            messages = json.load(f)
+            
+    else:
+        messages = []
+        
+    conversation = [
+        n for m in messages
+        if m["expediteur"] == expediteur
+        or m["destinataire"] == expediteur
+    ]
+    
+    affichage = ""
+    
+    for m in conversation:
+        affichage += f'<p><b>{m["expediteur"]}</b> a {m["destinataire"]} : {m["message"]} <small>{m.get("date", "")}</small></p>'
+    choix = "".join(
+        f'<option value="{u["email"]}">{u["email"]}</option>'
+        for u in utilisateurs if u["email"] != expediteur
+        
+    )
+    
+    return f"""
+    <h3>Vapvap</h3>
+    <a href=home.php class="maison">H</a>
+    <h2>Messagerie</h2>
+    
+       <div>
+    {affichage}
+    </div>
+    <form method="post">
+        <select name="destinataire">{choix}</select>
+        <br><br>
+        <textarea name="message" required></textarea>
+        <br><br>
+        <button type="submit">Envoyer</button>
+    </form>
+    {affichage}
+    </div>
+    <style>
+    .zone-messages {
+    width: 100%;
+    border: 1px  solid #ccc;
+    padding: 10px;
+    height: 400px;
+    overflow-y: auto;
+    }
+    </style>
+    """
+    
+app.run(host="127.0.0.1", port=5001)
