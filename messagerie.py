@@ -61,7 +61,7 @@ def messagerie():
     
     return f"""
     <h3>Vapvap</h3>
-    <a href=https://monprojet2-2.onrender.com/ class="maison">H</a>
+    <a href=https://monprojet2-2.onrender.com/home.php class="maison">H</a>
     <h2>Messagerie</h2>
     
        <div>
