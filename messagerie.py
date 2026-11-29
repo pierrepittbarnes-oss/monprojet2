@@ -76,14 +76,6 @@ def messagerie():
     </form>
     {affichage}
     </div>
-    <style>
-    .zone-messages {
-    border: 1px  solid #ccc;
-    padding: 10px;
-    height: 400px;
-    overflow-y: auto;
-    }
-    </style>
     """
     
 app.run(host="127.0.0.1", port=5001)
