@@ -78,7 +78,6 @@ def messagerie():
     </div>
     <style>
     .zone-messages {
-    width: 100%;
     border: 1px  solid #ccc;
     padding: 10px;
     height: 400px;
