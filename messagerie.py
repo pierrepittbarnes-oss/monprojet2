@@ -1,4 +1,4 @@
-hifrom flask import Flask, request
+from flask import Flask, request
 import json
 from pathlib import Path
 from datetime import datetime
@@ -77,5 +77,11 @@ def messagerie():
     {affichage}
     </div>
     """
-import os    
+import os  
+from supabase import create_client
+
+SUPABASE_URL = os.environ.get("SUPABASE_URL")
+SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
+
+supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5001)))
