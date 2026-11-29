@@ -65,7 +65,7 @@ foreach ($messages as $message) {
 ?>
 
 <!Doctype html>
-<a href="http://127.0.0.1:5000/?email=<?= urlencode($_SESSION['email']) ?>">Messagerie</a>
+<a href="https://monprojet22.onrender.com/?email=<?= urlencode($_SESSION['email']) ?>">Messagerie</a>
 📩
 <html lang="fr">
 <head>
