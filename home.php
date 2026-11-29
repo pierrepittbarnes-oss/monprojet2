@@ -1,4 +1,3 @@
-<h3>Vapvap</h3>
 <?php
 session_start();
 echo $_SESSION["email"] ?? "EMAIL ABSENT";
