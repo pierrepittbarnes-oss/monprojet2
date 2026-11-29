@@ -196,7 +196,7 @@ text-align:left;
 <body>
 
 <div class="navbar">
-clavardage
+Vapvap
 </div>
 <form method="GET" action="home.php">
 <div class="recherche">
