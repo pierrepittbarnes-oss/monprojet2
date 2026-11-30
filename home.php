@@ -143,7 +143,7 @@ body {
 	margin-right:10px;
 	text-decoration:none;
 	position: absolute;
-	top: 10px;
+	top: 20px;
 	right: 30px;
 }
 .nom-profil{
