@@ -144,7 +144,7 @@ body {
 	text-decoration:none;
 	position: absolute;
 	top: 70px;
-	right: 30px;
+	right: 20px;
 }
 @media (max-width: 600px) {
 	.menu-points {
