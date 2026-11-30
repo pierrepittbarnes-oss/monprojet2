@@ -137,7 +137,7 @@ body {
 	border-bottom:1px solid #ddd;
 }
 .menu-points{
-	font-size:24px;
+	font-size:30px;
 	font-weight:bold;
 	color: #000;
 	margin-right:10px;
