@@ -95,7 +95,7 @@ body {
 }
 
 .recherche input{
-	width:100px;
+	width:150px;
 	flex:none;
 	padding:13px;
 	border:none;
