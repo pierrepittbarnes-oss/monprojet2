@@ -142,8 +142,8 @@ body {
 	color: #000;
 	margin-right:10px;
 	text-decoration:none;
-	position:absolute;
-	top: 5px;
+	position:relative;
+	top: 2px;
 	right: 30px;
 }
 .nom-profil{
