@@ -218,7 +218,6 @@ Vapvap
 
 <div class="conversations">
 <h3>LISTE DES CONVERSATIONS</h3>
-<div class="conversation">
 <div class="conteneur-messages"> <div>
 <?php
 $fichier = "Messages.json";
