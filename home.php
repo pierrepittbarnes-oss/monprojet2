@@ -142,7 +142,7 @@ body {
 	color: #000;
 	margin-right:10px;
 	text-decoration:none;
-	position:relative;
+	position: absolute;
 	top: 5px;
 	right: 30px;
 }
