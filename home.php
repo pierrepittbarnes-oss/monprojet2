@@ -148,7 +148,7 @@ body {
 }
 @media (max-width: 600px) {
 	.menu-points {
-		top: 100px;
+		top: 150px;
 	}
 }
 .nom-profil{
