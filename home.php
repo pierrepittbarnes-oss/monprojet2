@@ -146,6 +146,11 @@ body {
 	top: 70px;
 	right: 30px;
 }
+@media (max-width: 600px) {
+	.menu-points {
+		top: 40px;
+	}
+}
 .nom-profil{
 	text-align: center;
 	font-weight: bold;
