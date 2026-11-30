@@ -83,5 +83,9 @@ from supabase import create_client
 SUPABASE_URL = os.environ.get("SUPABASE_URL")
 SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
 
-supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
+supabase = create_client(url ,key)
+test = supabase.table("messages").select("*").limit(1). execute()
+print("Connexion Supabase OK")
+print(test.data)
+
 app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5001)))
