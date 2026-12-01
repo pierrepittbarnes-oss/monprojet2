@@ -80,8 +80,6 @@ def messagerie():
 import os  
 from supabase import create_client
 
-SUPABASE_URL = os.environ.get("SUPABASE_URL")
-SUPABASE_KEY = os.environ.get("SUPABASE_KEY")
 url = os.getenv ("SUPABASE_URL")
 key = os.getenv ("SUPABASE_KEY")
 supabase = create_client(url ,key)
