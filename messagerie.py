@@ -83,7 +83,7 @@ from supabase import create_client
 url = os.getenv ("SUPABASE_URL")
 key = os.getenv ("SUPABASE_KEY")
 supabase = create_client(url ,key)
-test = supabase.table("messages").select("*").limit(1).execute()
+test = supabase.table("messages").select("*").limit(1) .execute()
 print("Connexion Supabase OK")
 print(test.data)
 
