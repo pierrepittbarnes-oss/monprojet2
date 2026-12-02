@@ -127,7 +127,7 @@ body {
 	margin:auto;
 }
 .conversations {
-	background:white;
+	background:red;
 	margin:10px;
 	paddind:15px;
 	border-radius:12px;
