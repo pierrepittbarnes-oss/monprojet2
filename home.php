@@ -161,7 +161,7 @@ body {
 .conteneur-messages {
 	width: 100%;
 	min-height:400px;
-	background:white;
+	background: yellow;
 	padding: 10px;
 	border-radius:8px;
 }
