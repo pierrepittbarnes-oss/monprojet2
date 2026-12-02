@@ -1,5 +1,11 @@
 from flask import Flask, request
 import json
+import os
+
+FICHIER = "messages.json"
+
+def enregistrer_message(message):
+    messages = []
 from pathlib import Path
 from datetime import datetime
 if os.path.exits(FICHIER):
