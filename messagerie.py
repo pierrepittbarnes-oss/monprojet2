@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 from datetime import datetime
 
-FICHIER = "messages.json"
+FICHIER = "/var/data/messages.json"
 
 def enregistrer_message(message):
     messages = []
