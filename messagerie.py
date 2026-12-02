@@ -2,7 +2,15 @@ from flask import Flask, request
 import json
 from pathlib import Path
 from datetime import datetime
-app = Flask(__name__)
+if os.path.exits(FICHIER):
+    with open(FICHIER, "r", encoding="utf-8") as f:
+        messages = json.load(f)
+
+messages.apenn(message)
+
+with open(FICHIER, "w" encoding="utf-8") as f:
+    json.dump(messages, f, ensure_ascii=False, indent=4)
+app = Flask(__name__) 
 dossier = Path(__file__).parent
 
 @app.route("/", methods=["GET", "POST"])
