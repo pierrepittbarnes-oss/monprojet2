@@ -109,7 +109,7 @@ body {
 .encadrements{
 	display:flex;
 	gap:10px;
-	padding:10px;
+	padding;10px;
 }
 .encadrements{
 	flex:1;
