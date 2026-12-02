@@ -113,7 +113,7 @@ body {
 }
 .encadrements{
 	flex:1;
-	background:white;
+	background:red;
 	border-radius:12px;
 	paddind:20px 5px;
 	text-align:center;
