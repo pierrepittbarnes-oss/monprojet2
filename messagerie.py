@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 from datetime import datetime
 
-FICHIER = "/var/data/messages.json"
+FICHIER = str(Path(__file__).parent / "messages.json")
 
 def enregistrer_message(message):
     messages = []
@@ -92,14 +92,5 @@ def messagerie():
     {affichage}
     </div>
     """
-import os  
-from supabase import create_client
-
-url = os.getenv ("SUPABASE_URL")
-key = os.getenv ("SUPABASE_KEY")
-supabase = create_client(url ,key)
-test = supabase.table("messages").select("*").limit(1) .execute()
-print("Connexion Supabase OK")
-print(test.data)
 
 app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5001)))
