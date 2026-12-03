@@ -3,20 +3,5 @@
         "expediteur": "utilisateurs connecte",
         "destinataire": "email choisi dans utilisateurs.json",
         "message": "ben on se retrouve"
-
-        "expediteur": "PittBarnes",
-        "destinataire": "Anne",
-        "message": "hello🤗 comment vas-tu"
-        "date": "2026/12/03 12:05:00"
-        
-        "expediteur":" Anne",
-        "destinataire": "Pittbarnes",
-        "message": " on se voit pour la danse"
-        "date": "2026/12/03 01:02:00"
-
-        "expediteur":" PittBarnes",
-        "destinataire": "Anne",
-        "message": "dacc mais je suis à manathan"
-        "date": "2026/12/03 01:03:01"
     }
 ]
