@@ -4,8 +4,6 @@ import os
 from pathlib import Path
 from datetime import datetime
 
-FICHIER = str(Path(__file__).parent / "Messages.json")
-
 def enregistrer_message(message):
         messages = []
     
