@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 from datetime import datetime
 
-FICHIER = str(Path(__file__).parent / "messages.json")
+FICHIER = str(Path(__file__).parent / "Messages.json")
 
 def enregistrer_message(message):
     messages = []
@@ -31,7 +31,7 @@ def messagerie():
         destinataire = request.form["destinataire"]
         message = request.form["message"]
         
-        fichier = dossier / "messages.json"
+        fichier = dossier / "Messages.json"
         if fichier.exists():
             with open(fichier, encoding="utf-8") as f:
                 messages = json.load(f)
@@ -49,7 +49,7 @@ def messagerie():
             json.dump(messages, f, indent=4, ensure_ascii=False)
         print("Message enregistre :", expediteur, "_>", destinataire, "|", message, "|", messages[-1]["date"])
         return "Message enregistre"
-    fichier = dossier / "messages.json"
+    fichier = dossier / "Messages.json"
     
     if fichier.exists():
         with open(fichier, "r", encoding="utf-8") as f:
