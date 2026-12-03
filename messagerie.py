@@ -7,7 +7,7 @@ from datetime import datetime
 FICHIER = str(Path(__file__).parent / "Messages.json")
 
 def enregistrer_message(message):
-    messages = []
+        messages = []
     
         if os.path.exits(FICHIER):
                 with open(FICHIER, "r", encoding="utf-8") as f:
