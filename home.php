@@ -8,7 +8,7 @@ $resultats = [];
 if (!is_array($profils)) {
 	$profils = [];
 }
-foreach ($profils as $email => $profil) {
+
 	
 	
 if (stripos($profil['nom_profil'] ?? '', $recherche) !== false && $recherche !== '') {
