@@ -9,9 +9,7 @@ if (!is_array($profils)) {
 	$profils = [];
 }
 foreach ($profils as $email => $profil) {
-	echo '<a href="message22.php?destinataire=' . urlencode($email) . '">';
-	echo htmlspecialchars($profil['nom_profil']);
-	echo '</a>';
+	
 	
 if (stripos($profil['nom_profil'] ?? '', $recherche) !== false && $recherche !== '') {
 		$resultats[$email] = $profil;
