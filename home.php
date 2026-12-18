@@ -208,6 +208,25 @@ text-align:left;
     box-sizing: border-box;
 	z-index: 1000;
 }
+.navigation a {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 85px;
+	height: 64px;
+	background: #e8f2ff;
+	border: 1px solid #b8d5ff;
+	border-radius: 10px;
+	color: #1877f2;
+	text-decoration: none;
+	font-size: 13px;
+	gap: 5px;
+}
+	
+	
+	
+	
 	
 </style>
 </head>
