@@ -223,6 +223,10 @@ text-align:left;
 	font-size: 13px;
 	gap: 5px;
 }
+.navigation i {
+	width: 23px;
+	height: 23px;
+}
 	
 	
 	
