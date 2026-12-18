@@ -249,7 +249,13 @@ if (file_exists($fichier)) {
    <strong><?php echo htmlspecialchars($contact); ?></strong>
    </div>
    <?php endforeach; ?>
+<!doctype html>
+	<html lang="fr">
+	<h2>vapvap</h2>
 <img src="data:image/jpeg;base64,">
+	</html>
+	
+	
    
 </div>
 </body>
