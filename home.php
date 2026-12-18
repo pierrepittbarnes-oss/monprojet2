@@ -256,6 +256,14 @@ img src="vapvap_home.jpg" alt="vapvap" width="80%"
 			<a href="home.php"> 
 				<span>home</span>
 			</a>
+
+			<a href="reels.php">
+				<span>reels</span>
+				</a>
+			
+			<a href="voice.php">
+				<span>voice</span>
+			</a>
 	</html>
 	
 	
