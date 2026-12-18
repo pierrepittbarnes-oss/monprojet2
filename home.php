@@ -252,7 +252,7 @@ if (file_exists($fichier)) {
 <!doctype html>
 	<html lang="fr">
 	<h2>vapvap</h2>
-<img src="vapvap_home.jpg">
+<img src="vapvap_home.jpg" alt="vapvap" width="100%">
 	</html>
 	
 	
