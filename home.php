@@ -249,6 +249,7 @@ if (file_exists($fichier)) {
    <strong><?php echo htmlspecialchars($contact); ?></strong>
    </div>
    <?php endforeach; ?>
+<img src="data:image/jpeg;base64,">
    
 </div>
 </body>
