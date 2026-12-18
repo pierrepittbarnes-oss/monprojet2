@@ -194,6 +194,21 @@ text-align:left;
 	font-size:13px;
 	margin-left:700px;
 }
+.navigation {
+	display: flex;
+	justify-content: space-around;
+	aligns-item: center;
+	gap: 12px;
+	padding: 10px;
+	background: #ffffff;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+    box-sizing: border-box;
+	z-index: 1000;
+}
+	
 </style>
 </head>
 <body>
