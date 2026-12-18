@@ -255,6 +255,7 @@ img src="vapvap_home.jpg" alt="vapvap" width="80%"
 		<nav class="navigation">
 			<a href="home.php"> 
 				<span>home</span>
+				<i data-lucide="house"></i>
 			</a>
 
 			<a href="reels.php">
@@ -264,6 +265,7 @@ img src="vapvap_home.jpg" alt="vapvap" width="80%"
 			<a href="voice.php">
 				<span>voice</span>
 			</a>
+		</nav>
 	</html>
 	
 	
