@@ -254,22 +254,22 @@ if (file_exists($fichier)) {
 img src="vapvap_home.jpg" alt="vapvap" width="80%"
 		<nav class="navigation">
 			<a href="home.php"> 
-				<span>home</span>
 				<i data-lucide="house"></i>
+				<span>home</span>
 			</a>
 
 			<a href="reels.php">
+				<i data-lucide="clapperboard"></i>
 				<span>reels</span>
 				</a>
 			
 			<a href="voice.php">
+				<i data-lucide="mic"></i>
 				<span>voice</span>
 			</a>
+			
 		</nav>
-	</html>
-	
-	
-   
+
 </div>
 </body>
 </html>
