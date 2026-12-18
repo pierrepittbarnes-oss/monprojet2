@@ -214,7 +214,7 @@ text-align:left;
 	justify-content: center;
 	align-items: center;
 	width: 60px;
-	height: 32px;
+	height: 42px;
 	background: #e8f2ff;
 	border: 1px solid #b8d5ff;
 	border-radius: 10px;
