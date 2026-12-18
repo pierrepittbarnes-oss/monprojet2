@@ -252,6 +252,10 @@ if (file_exists($fichier)) {
 	<html lang="fr">
 	<h2>vapvap</h2>
 img src="vapvap_home.jpg" alt="vapvap" width="80%"
+		<nav class="navigation">
+			<a href="home.php"> 
+				<span>home</span>
+			</a>
 	</html>
 	
 	
