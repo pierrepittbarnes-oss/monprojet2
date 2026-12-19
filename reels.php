@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-$usersFile = __DIR__ . '/utilisateur.json';
+$usersFile = __DIR__ . '/utilisateurs.json';
 $reelsFile = __DIR__ . '/reels.json';
 
 // Vérifier la connexion
