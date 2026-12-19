@@ -103,7 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 
-<h2>VAPVAP REELS</h2>
+<h2>Reels vapvap</h2>
 
 <p><?php echo htmlspecialchars($message, ENT_QUOTES, 'UTF-8'); ?></p>
 
