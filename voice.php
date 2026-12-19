@@ -101,7 +101,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'send_
         'audio/x-aac' => 'acc',
         'audio/x-caf' => 'caf',
         'audio/x-ms-wma' => 'wma',
-        'audio/x-pn-wav' => 'wav'
+        'audio/x-pn-wav' => 'wav',
+        'audio/opus' => 'opus'
     ];
 
     if (!isset($allowed[$mime])) {
