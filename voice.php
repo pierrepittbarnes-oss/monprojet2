@@ -81,7 +81,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'send_
 
     $finfo = new finfo(FILEINFO_MIME_TYPE);
     $mime = $finfo->file($audio['tmp_name']);
+    echo "MIME AUDIO : " . $mime;
+    exit;
     $allowed = [
+        
         'audio/webm' => 'webm',
         'audio/ogg'  => 'ogg',
         'application/ogg' => 'ogg',
