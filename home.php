@@ -288,7 +288,7 @@ if (file_exists($fichier)) {
    <?php endforeach; ?>
 <!doctype html>
 	<html lang="fr">
-img src="vapvap_home.jpg" alt="vapvap" width="80%"
+<img src="vapvap_home.jpg" alt="vapvap" width="80%">
 		<nav class="navigation">
 			<a href="home.php"> 
 				<i data-lucide="house"></i>
