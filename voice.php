@@ -88,7 +88,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'send_
         'audio/mp4'  => 'm4a',
         'audio/mpeg' => 'mp3',
         'audio/wav'  => 'wav',
-        'audio/x-wav'=> 'wav'
+        'audio/x-wav'=> 'wav',
         'audio/3gpp' => '3gp'
     ];
 
