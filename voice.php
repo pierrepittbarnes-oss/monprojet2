@@ -92,7 +92,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['action'] ?? '') === 'send_
         'audio/3gpp' => '3gp',
         'audio/aac' => 'aac',
         'audio/amr' => 'amr',
-        'audio/amr-wb' => 'awb'
+        'audio/amr-wb' => 'awb',
+        'audio/3gpp2' => '3g2',
+        'audio/x-m4a' => 'm4a',
+        'audio/x-aac' => 'acc',
+        'audio/x-caf' => 'caf',
+        'audio/x-ms-wma' => 'wma',
+        'audio/x-pn-wav' => 'wav'
     ];
 
     if (!isset($allowed[$mime])) {
