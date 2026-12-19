@@ -295,7 +295,7 @@ if (file_exists($fichier)) {
 				<span>home</span>
 			</a>
 
-			<a href="Reels.php">
+			<a href="Reels1.php">
 				<i data-lucide="clapperboard"></i>
 				<span>reels</span>
 				</a>
