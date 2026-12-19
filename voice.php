@@ -3,11 +3,11 @@ session_start();
 
 /*
  * VAPVAP - voice.php
- * Comptes lus depuis utilisateur.json.
+ * Comptes lus depuis utilisateurs.json.
  * Les vocaux sont enregistrés dans voice.json et dans le dossier voices/.
  */
 
-$usersFile = __DIR__ . '/utilisateur.json';
+$usersFile = __DIR__ . '/utilisateurs.json';
 $voiceFile = __DIR__ . '/voice.json';
 $voiceDir  = __DIR__ . '/voices';
 
