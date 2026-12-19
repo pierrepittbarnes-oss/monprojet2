@@ -34,7 +34,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!isset($_FILES['video']) ||
         $_FILES['video']['error'] !== UPLOAD_ERR_OK) {
         $message = "Veuillez choisir une vidéo.";
-    } elseif ($destinataireExiste ||
+    } elseif (!isset($utilisateurs[$destinataire)
               $destinataire === $expediteur) {
         $message = "Destinataire invalide.";
     } else {
