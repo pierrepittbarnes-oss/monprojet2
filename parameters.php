@@ -71,7 +71,7 @@ if (($u["email"] ?? '') === $email) {
    }
  }
 ?>
-<form action="profil.php1" method="POST" enctype="multipart/form-data">
+<form action="profil.php" method="POST" enctype="multipart/form-data">
 <div class="profil-container">
 <label for="photo" class="bouton-profil">
 	<span>+</span>
