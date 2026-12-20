@@ -55,8 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['photo'])) {
         exit("Impossible d'enregistrer la photo.");
     }
 
-    $profils[$email] = [
-        'photo' => "photos/" . $nom
+    $profils[$email]['photo'] = "photos/" . $nom;
     ];
 
     $json = json_encode(
