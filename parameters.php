@@ -87,6 +87,27 @@ value="<?php echo htmlspecialchars($nomActuel); ?>">
 </div>
 
 <style>
+.profil-container {
+	display: flex;
+	justify-content: center;
+	margin: 20px;
+}
+.bouton-profil {
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	border: 2px solid #1877f2;
+	background: #e5e5e5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer 
+}
+.bouton-profil span {
+	fond-size: 40px;
+	color: #1877f2;
+}
+	
 .profil {
 text-align:center;
 padding: 20px;
