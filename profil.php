@@ -69,7 +69,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['photo'])) {
     }
 
     echo "Photo de profil enregistrée.";
-    exit;
+    
 }
 
 // Afficher la photo actuelle si elle existe
