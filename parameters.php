@@ -1,7 +1,7 @@
 <?php
 session_start();
 $profils = json_decode(
-	file_get_contents(__DIR__ . "/profils.json"),
+	file_get_contents(__DIR__ . "/profil.json"),
 	true
 );
 $email = $_SESSION['email'] ?? '';
