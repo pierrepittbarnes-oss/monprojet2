@@ -1,12 +1,5 @@
 <?php
 session_start();
-$profils = json_decode(
-	file_get_contents(__DIR__ . "/Photoprofil.json"),
-	true
-);
-$email = $_SESSION['email'] ?? '';
-$photo = $profils[$email]['photo'] ?? '';
-?>
        
 
 $email = $_SESSION['email'] ?? '';
