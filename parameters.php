@@ -4,7 +4,9 @@ $profils = json_decode(
 	file_get_contents(__DIR__ . "/profils.json"),
 	true
 );
-$
+$email = $_SESSION['email'] ?? '';
+$photo = $profils['email'] ['photo'] ?? '';
+
 $email = $_SESSION['email'] ?? '';
 if (isset($_FILES["photo"])) {
 	move_uploaded_file($_FILES["photo"]["tmp_name"], "photos/" . $_FILES["photo"]["name"]);
