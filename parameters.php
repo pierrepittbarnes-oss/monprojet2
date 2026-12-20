@@ -69,11 +69,12 @@ if (($u["email"] ?? '') === $email) {
    }
  }
 ?>
+<form action="profil.php" method="POST" enctype="multipart/form-data">
 <div class="profil-container">
 <label for="photo" class="bouton-profil">
 	<span>+</span>
 </label>
-	<input type="file" id="photo" name="photo" accept="image/*" hidden> </div>
+	<input type="file" id="photo" name="photo" accept="image/*" hidden> </div> <button type="submit">Enregistrer</button> </form>
 
 <div class="profil">
 <div class="rond-profil">
