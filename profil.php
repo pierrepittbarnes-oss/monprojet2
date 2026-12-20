@@ -56,7 +56,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['photo'])) {
     }
 
     $profils[$email]['photo'] = "photos/" . $nom;
-    ];
 
     $json = json_encode(
         $profils,
