@@ -7,6 +7,15 @@ $profils = json_decode(
 $email = $_SESSION['email'] ?? '';
 $photo = $profils['email'] ['photo'] ?? '';
 
+<div class="profil-container">
+	<div class="bouton-profil">
+	   <?php if ($photo): ?>
+	        <img src="<?php echo htmlspecialchars($photo); ?>">
+       <?php else: ?> 
+           +
+       <?php endif; ?>
+       
+
 $email = $_SESSION['email'] ?? '';
 if (isset($_FILES["photo"])) {
 	move_uploaded_file($_FILES["photo"]["tmp_name"], "photos/" . $_FILES["photo"]["name"]);
