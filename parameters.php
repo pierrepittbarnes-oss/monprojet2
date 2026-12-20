@@ -78,9 +78,6 @@ if (($u["email"] ?? '') === $email) {
 </label>
 	<input type="file" id="photo" name="photo" accept="image/*" hidden> </div> <button type="submit" class="bouton">Enregistrer</button> </form>
 
-<div class="profil">
-<div class="rond-profil">
-<form method="POST" enctype="multipart/form-data"> <input type ="file" name ="photo" accept="image/*"> <button type="submit" name="upload">+</button> </form> 
 </div>
 <form method="POST" action="parameters.php">
 <label>Nom du profil</label> <input type="text" name="nom_profil" placeholder="Ajouter ou modifier votre nom"
