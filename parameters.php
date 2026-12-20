@@ -14,6 +14,8 @@ $photo = $profils['email'] ['photo'] ?? '';
        <?php else: ?> 
            +
        <?php endif; ?>
+</div>
+</div>
        
 
 $email = $_SESSION['email'] ?? '';
