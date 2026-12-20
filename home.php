@@ -11,6 +11,7 @@ $nom = $profil['nom_profil'] ?? '';
 $photo = $profil['photo'] ?? '';
 ?>
 
+
 echo $_SESSION["email"] ?? "EMAIL ABSENT";
 var_dump($_SESSION);
 $recherche = trim($_GET['recherche'] ?? '');
@@ -260,7 +261,16 @@ Vapvap
 
 <div class="encadrement">
 <div class="photo"></div>
-<div class="nom-profil">
+
+<div class="profil">
+	<?php if (!empty($photo)): ?>
+	    <img src="<?= htmlspecialchars($photo) ?>" class="photo-profil">
+	<?php endif; ?>
+
+	<span><?= htmlspecialchars($nom) ?></span> 
+</div>
+<div class="nom-profil"> ?>
+	
 <?php echo "  "  . htmlspecialchars($nomProfil); ?>
 </div>
 
