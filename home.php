@@ -2,7 +2,7 @@
 session_start();
 $profils = [];
 if (files_exits("profil.json")) {
-    $profils = json_decode(file_get_contents(profil.json"), true) ?? [];
+    $profils = json_decode(file_get_contents("profil.json"), true) ?? [];
 }
 $email = $_SESSION['email'] ?? '';
 $profil = $profil[$email] ?? [];
