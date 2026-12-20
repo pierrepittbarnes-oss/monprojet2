@@ -1,16 +1,5 @@
 <?php
 session_start();
-$profils = [];
-
-    $profils = json_decode(file_get_contents("profil.json"), true) ?? [];
-}
-$email = $_SESSION['email'] ?? '';
-$profil = $profil[$email] ?? [];
-
-$nom = $profil['nom_profil'] ?? '';
-$photo = $profil['photo'] ?? '';
-?>
-
 
 echo $_SESSION["email"] ?? "EMAIL ABSENT";
 var_dump($_SESSION);
