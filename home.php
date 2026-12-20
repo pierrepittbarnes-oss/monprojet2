@@ -1,7 +1,7 @@
 <?php
 session_start();
 $profils = [];
-if (file_exits("profil.json")) {
+if (file_exists("profil.json")) {
     $profils = json_decode(file_get_contents("profil.json"), true) ?? [];
 }
 $email = $_SESSION['email'] ?? '';
