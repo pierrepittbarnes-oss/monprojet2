@@ -6,7 +6,7 @@ $profils = json_decode(
 );
 $email = $_SESSION['email'] ?? '';
 $photo = $profils['email'] ['photo'] ?? '';
-?>
+
 <div class="profil-container">
 	<div class="bouton-profil">
 	   <?php if ($photo): ?>
