@@ -76,7 +76,7 @@ if (($u["email"] ?? '') === $email) {
 <label for="photo" class="bouton-profil">
 	<span>+</span>
 </label>
-	<input type="file" id="photo" name="photo" accept="image/*" hidden> </div> <button type="submit" name="enregistrer_photo">Enregistrer</button> </form>
+	<input type="file" id="photo" name="photo" accept="image/*" hidden> </div> <button type="submit">Enregistrer</button> </form>
 <div class ="profil">
 <div class="rond-profil">
 </div>
