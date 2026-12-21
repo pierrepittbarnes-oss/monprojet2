@@ -143,7 +143,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
 </body>
     <style>
-        
+.conteneur-reels {
+    width: 100%;
+    max-width: 450px;
+    min-height: 599px;
+    margin: 20px auto;
+    padding: 10px;
+    background: #111;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+}
+    
+    
     </style>
 </html>
 
