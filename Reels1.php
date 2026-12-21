@@ -139,7 +139,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </form>
     <!doctype html>
     <div class="conteneur-reels">
-    <h4<p> Les videos apparaîtront ici</p></h4>
+    <h4><p> Les vidéos apparaîtront ici</p></h4>
     </div>
 </body>
+    <style>
+        
+    </style>
 </html>
+
