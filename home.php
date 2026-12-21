@@ -252,14 +252,7 @@ Vapvap
 <div class="photo"></div>
 
 <div class="profil">
-	<?php if (!empty($photo)): ?>
-	    <img src="<?= htmlspecialchars($photo) ?>" class="photo-profil">
-	<?php endif; ?>
-	<?
-$nom = $profilConnecte = ['nom_profil'] ?? '';
-$photo = $profilConnecte['photo'] ?? '';
-	<span><?= htmlspecialchars($nom) ?></span> 
-</div>
+	
 <div class="nom-profil"> ?>
 	
 <?php echo "  "  . htmlspecialchars($nomProfil); ?>
