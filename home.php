@@ -252,7 +252,7 @@ Vapvap
 <div class="photo"></div>
 	
 <div class="nom-profil">
-<?php echo "  "  . htmlspecialchars($nomProfil);
+   <?php echo "  "  . htmlspecialchars($nomProfil);?>
 </div>
 
 </div>
