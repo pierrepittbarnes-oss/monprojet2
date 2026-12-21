@@ -137,9 +137,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <button type="submit">Envoyer le Reel</button>
 </form>
+    <!doctype html>
     <div class="conteneur-reels">
     <p> mes videos apparaîtront ici</p>
     </div>
-    <button type="submit">like</button>
 </body>
 </html>
