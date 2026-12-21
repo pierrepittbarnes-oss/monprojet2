@@ -103,6 +103,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="conteneur-reels">
 </div>
 </head>
+<style>
+.conteneur-reels {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+<style>
 <body>
 
 <h2>vapvap Reels</h2>
