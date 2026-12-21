@@ -146,7 +146,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 .conteneur-reels {
     width: 90%;
     height: 500%;
-    margin: 40px auto 15px;
+    min-height: 500%;
+    margin: 40px auto;
     padding: 10px;
     background: blue;
     border-radius: 12px;
