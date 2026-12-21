@@ -116,7 +116,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
            <?$email = $utilisateur['email']; ?>
             <?php if ($email !== $expediteur): ?>
                 <option value="<?php echo htmlspecialchars($email); ?>">
-                    <?php echo htmlspecialchars($utilisateur['Nom_profil']); ?>
+                    <?php echo htmlspecialchars($utilisateur['nom_profil']); ?>
                 </option>
             <?php endif; ?>
         <?php endforeach; ?>
