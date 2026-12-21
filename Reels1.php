@@ -116,7 +116,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
            <?$email = $utilisateur['email']; ?>
             
                 <option value="<?php echo htmlspecialchars($email); ?>">
-                    <?php echo htmlspecialchars($utilisateur['Nom'] ?? 'Nom absent'); ?>
+                    <?php echo htmlspecialchars($utilisateur['Nom']); ?>
                 </option>
         
         <?php endforeach; ?>
