@@ -144,12 +144,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </body>
     <style>
 .conteneur-reels {
-    width: 100%;
-    max-width: 450px;
-    min-height: 599px;
-    margin: 20px auto;
+    width: 90%;
+    height: 180%;
+    margin: 15px auto;
     padding: 10px;
-    background: #111;
+    background: blue;
     border-radius: 12px;
     display: flex;
     flex-direction: column;
