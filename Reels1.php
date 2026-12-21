@@ -114,11 +114,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <option value="">Sélectionner un utilisateur</option>
         <?php foreach ($utilisateurs as $utilisateur): ?>
            <?$email = $utilisateur['email']; ?>
-            <?php if ($email !== $expediteur): ?>
+            
                 <option value="<?php echo htmlspecialchars($email); ?>">
                     <?php echo htmlspecialchars($utilisateur['nom_profil']); ?>
                 </option>
-            <?php endif; ?>
+        
         <?php endforeach; ?>
     </select>
 
