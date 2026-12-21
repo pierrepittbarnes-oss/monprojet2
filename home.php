@@ -250,11 +250,8 @@ Vapvap
 
 <div class="encadrement">
 <div class="photo"></div>
-
-<div class="profil">
 	
-<div class="nom-profil"> ?>
-	
+<div class="nom-profil">
 <?php echo "  "  . htmlspecialchars($nomProfil); ?>
 </div>
 
