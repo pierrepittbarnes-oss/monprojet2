@@ -100,17 +100,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VAPVAP - Reels</title>
-<div class="conteneur-reels">
-</div>
-<style>
-.conteneur-reels {
-    width: 80%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-}
-<style>
 </head>
 <body>
 
@@ -148,6 +137,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <button type="submit">Envoyer le Reel</button>
 </form>
-
+    <div class="conteneur-reels">
+    <p> mes videos apparaîtront ici</p>
+    </div>
+    <button type="submit">like</button>
 </body>
 </html>
