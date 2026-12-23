@@ -266,8 +266,10 @@ Vapvap
 <div class="conteneur-messages"> <div>
 <?php
 $fichier = "messages";
-if (file_exists($fichier)) {
-	$messages = json_decode(file_get_contents($fichier), true);
+messages = [];
+
+$stmt = $pdo->query("SELECT * FROM messages ORDER BY date ASC");
+$messages = $stmt->fetchAll(PDO::FETCH_ASSOC);
 	if (is_array($messages)) {
      	foreach ($messages as $m) {
 		if ($m["expediteur"] == $_SESSION["email"]) {
