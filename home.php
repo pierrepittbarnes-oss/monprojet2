@@ -1,6 +1,5 @@
 <?php
 session_start();
-require_once 'conf.php';
 
 echo $_SESSION["email"] ?? "EMAIL ABSENT";
 var_dump($_SESSION);
