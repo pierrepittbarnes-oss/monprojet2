@@ -40,7 +40,7 @@ $messages = [];
 $stmt =$pdo->query("SELECT * FROM messages ORDER BY date ASC");
 $messages = $stmt->fetchAll(PDO::ASSOC);
 
-}
+
 $conversations = [];
 
 foreach ($messages as $message) {
