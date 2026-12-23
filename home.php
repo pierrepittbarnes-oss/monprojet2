@@ -35,7 +35,7 @@ foreach ($utilisateurs as $u) {
 }
 
 $email = $_SESSION['email'] ?? '';
-$fichier = "Messages.json";
+$fichier = "messages";
 $messages = [];
 if (is_file($fichier) && is_readable($fichier)) {
 	$messages = json_decode(file_get_contents($fichier), true) ?? [];
@@ -264,7 +264,7 @@ Vapvap
 <h3>LISTE DES CONVERSATIONS</h3>
 <div class="conteneur-messages"> <div>
 <?php
-$fichier = "Messages.json";
+$fichier = "messages";
 if (file_exists($fichier)) {
 	$messages = json_decode(file_get_contents($fichier), true);
 	if (is_array($messages)) {
