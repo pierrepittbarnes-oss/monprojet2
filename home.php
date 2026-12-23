@@ -266,7 +266,7 @@ Vapvap
 <div class="conteneur-messages"> <div>
 <?php
 $fichier = "messages";
-messages = [];
+$messages = [];
 
 $stmt = $pdo->query("SELECT * FROM messages ORDER BY date ASC");
 $messages = $stmt->fetchAll(PDO::FETCH_ASSOC);
