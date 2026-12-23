@@ -37,7 +37,8 @@ foreach ($utilisateurs as $u) {
 $email = $_SESSION['email'] ?? '';
 $fichier = "messages";
 $messages = [];
-if (is_file($fichier) && is_readable($fichier)) {
+$stmt =$pdo->query($SELECT * FROM messages ORDER BY date ASC");
+$messages = $stmt->fetchAll(PDO::ASSOC);
 	$messages = json_decode(file_get_contents($fichier), true) ?? [];
 }
 $conversations = [];
