@@ -284,7 +284,6 @@ $messages = $stmt->fetchAll(PDO::FETCH_ASSOC);
 		echo '</div>';
 	 }
    }
-}
 ?>
 </div>
 <?php foreach ($conversations as $contact => $dernierMessage): ?>
