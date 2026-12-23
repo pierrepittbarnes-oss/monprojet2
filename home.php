@@ -39,7 +39,7 @@ $fichier = "messages";
 $messages = [];
 $stmt =$pdo->query($SELECT * FROM messages ORDER BY date ASC");
 $messages = $stmt->fetchAll(PDO::ASSOC);
-	$messages = json_decode(file_get_contents($fichier), true) ?? [];
+
 }
 $conversations = [];
 
