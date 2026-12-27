@@ -36,7 +36,7 @@ foreach ($utilisateurs as $u) {
 $email = $_SESSION['email'] ?? '';
 $fichier = "messages";
 $messages = [];
-$stmt =$pdo->query("SELECT * FROM messages ORDER BY date ASC");
+if (is_file($fichier)) && is readable($fichier))
 $messages = $stmt->fetchAll(PDO::ASSOC);
 
 
