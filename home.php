@@ -269,7 +269,7 @@ Vapvap
 $fichier = "messages.json";
 $messages = [];
 	if (file_exists($fichier)) {
-	$messages = json_decode(file_get_contents($fichier);
+	$messages = json_decode(file_get_contents($fichier), true);
 
 
 	if (is_array($messages)) {
