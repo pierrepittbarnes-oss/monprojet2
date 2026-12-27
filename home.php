@@ -37,9 +37,9 @@ $email = $_SESSION['email'] ?? '';
 $fichier = "messages";
 $messages = [];
 if (is_file($fichier)) && is readable($fichier))
-$messages = $stmt->fetchAll(PDO::ASSOC);
-
-
+    $messages = Json_decode(file_get_contents($
+											  										  
+											  
 $conversations = [];
 
 foreach ($messages as $message) {
