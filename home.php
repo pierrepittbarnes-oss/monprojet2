@@ -34,7 +34,7 @@ foreach ($utilisateurs as $u) {
 }
 
 $email = $_SESSION['email'] ?? '';
-$fichier = "messages";
+$fichier = "messages.json";
 $messages = [];
 if (is_file($fichier) && is_readable($fichier)) {
     $messages = Json_decode(file_get_contents($fichier), true) ?? [];
