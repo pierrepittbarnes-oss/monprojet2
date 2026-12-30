@@ -1,4 +1,5 @@
 from flask import Flask, request
+import psychopg2
 import json
 import os
 from pathlib import Path
