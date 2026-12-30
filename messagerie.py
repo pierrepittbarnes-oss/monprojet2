@@ -34,7 +34,7 @@ def messagerie():
         destinataire = request.form["destinataire"]
         message = request.form["message"]
         
-        fichier = dossier / "messages.json"
+        fichier = dossier / "message.json"
         if fichier.exists():
             with open(fichier, encoding="utf-8") as f:
                 messages = json.load(f)
