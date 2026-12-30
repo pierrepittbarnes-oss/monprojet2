@@ -4,7 +4,9 @@ import json
 import os
 
 DATABASE_URL = "TON_ADRESSE_POSTGRESQL_RENDER"
-
+conn = psychopg2.connect(DATABASE_URL)
+print("Vapvap connecté à PostgreSQL)"
+      
 from pathlib import Path
 from datetime import datetime
 
