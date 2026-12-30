@@ -1,5 +1,5 @@
 from flask import Flask, request
-import psychopg2
+import psycopg2
 import json
 import os
 
