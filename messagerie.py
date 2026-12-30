@@ -2,6 +2,9 @@ from flask import Flask, request
 import psychopg2
 import json
 import os
+
+DATABASE_URL = "TON_ADRESSE_POSTGRESQL_RENDER"
+
 from pathlib import Path
 from datetime import datetime
 
