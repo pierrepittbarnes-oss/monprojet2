@@ -3,7 +3,7 @@ import psychopg2
 import json
 import os
 
-DATABASE_URL = "TON_ADRESSE_POSTGRESQL_RENDER"
+DATABASE_URL = "postgresql://vapvap_"
 conn = psychopg2.connect(DATABASE_URL)
 print("Vapvap connecté à PostgreSQL)"
       
