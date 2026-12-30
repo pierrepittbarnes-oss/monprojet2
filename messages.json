@@ -4,9 +4,4 @@
         "destinataire": "email choisi dans utilisateurs.json",
         "message": "ben on se retrouve"
     }
-    {
-        "expediteur": " utilisateur",
-        "destinataire": "je cherche",
-        "message": "allez"
-    }
 ]
