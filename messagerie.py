@@ -4,7 +4,7 @@ import json
 import os
 
 DATABASE_URL = "postgresql://vapvap_"
-conn = psychopg2.connect(DATABASE_URL)
+conn = psycopg2.connect("postgresql://vapvap_")
 print("Vapvap connecté à PostgreSQL)"
       
 from pathlib import Path
