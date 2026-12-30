@@ -5,7 +5,7 @@ import os
 
 DATABASE_URL = "postgresql://vapvap_"
 conn = psycopg2.connect("postgresql://vapvap_")
-print("Vapvap connecté à PostgreSQL)"
+print("vapvap connecté à PostgreSQL)"
       
 from pathlib import Path
 from datetime import datetime
@@ -52,7 +52,7 @@ def messagerie():
             json.dump(messages, f, indent=4, ensure_ascii=False)
         print("Message enregistre :", expediteur, "_>", destinataire, "|", message, "|", messages[-1]["date"])
         return "Message enregistre"
-    fichier = dossier / "messages.json"
+    fichier = dossier / "message.json"
     
     if fichier.exists():
         with open(fichier, "r", encoding="utf-8") as f:
