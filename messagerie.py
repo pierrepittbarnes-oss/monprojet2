@@ -5,7 +5,7 @@ import os
 
 DATABASE_URL = "postgresql://vapvap_user:XCvUp1iOPaOCWJhvf6hgdWee3Nq7J5go@dpg-dcq5fhd9el5s73ft99tg-a/vapvap"
 conn = psycopg2.connect("postgresql://vapvap_user:XCvUp1iOPaOCWJhvf6hgdWee3Nq7J5go@dpg-dcq5fhd9el5s73ft99tg-a/vapvap")
-print("vapvap connecté à PostgreSQL)"
+print("vapvap connecté à PostgreSQL")
       
 from pathlib import Path
 from datetime import datetime
