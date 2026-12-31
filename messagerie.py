@@ -22,8 +22,9 @@ def enregistrer_message(message):
             message["destinataire"],
             message["message"]
         ))
-     conn.commit()
-     return "Message enregistré"
+          
+    conn.commit()
+    return "Message enregistré"
 
         if os.path.exits(FICHIER):
                 with open(FICHIER, "r", encoding="utf-8") as f:
