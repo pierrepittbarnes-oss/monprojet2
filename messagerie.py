@@ -15,7 +15,16 @@ def enregistrer_message(message):
         cur.execute("""
             INSERT INTO messages
             (expediteur, destinataire, message)
-    
+
+            VALUES (%s, %s, %s)
+        """, (
+            message["expediteur"],
+            message["destinataire"],
+            message["message"]
+        ))
+     conn.commit()
+     return "Message enregistré"
+
         if os.path.exits(FICHIER):
                 with open(FICHIER, "r", encoding="utf-8") as f:
                     messages = json.load(f)
