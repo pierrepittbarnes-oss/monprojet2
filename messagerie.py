@@ -22,7 +22,8 @@ def enregistrer_message(message):
             message["destinataire"],
             message["message"]
         ))
-          
+
+      
     conn.commit()
     return "Message enregistré"
 
