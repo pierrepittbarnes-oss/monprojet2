@@ -11,7 +11,10 @@ from pathlib import Path
 from datetime import datetime
 
 def enregistrer_message(message):
-        messages = []
+    with conn.cursor() as cur:
+        cur.execute("""
+            INSERT INTO messages
+            (expediteur, destinataire, message)
     
         if os.path.exits(FICHIER):
                 with open(FICHIER, "r", encoding="utf-8") as f:
