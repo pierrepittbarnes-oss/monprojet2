@@ -27,7 +27,7 @@ def enregistrer_message(message):
     conn.commit()
     return "Message enregistré"
 
-        if os.path.exits(FICHIER):
+        if os.path.exists(FICHIER):
                 with open(FICHIER, "r", encoding="utf-8") as f:
                     messages = json.load(f)
 
