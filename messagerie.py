@@ -61,6 +61,7 @@ def messagerie():
             "message": message, 
             "date": datetime.now().strftime("%d-%m-%Y %H:%M:%S")
         }]
+enregistrer_message(messages[-1])
         
         with open(fichier, "w", encoding="utf-8") as f:
             json.dump(messages, f, indent=4, ensure_ascii=False)
