@@ -28,8 +28,8 @@ def enregistrer_message(message):
     return "Message enregistré"
 
     if os.path.exists(FICHIER):
-                with open(FICHIER, "r", encoding="utf-8") as f:
-                    messages = json.load(f)
+        with open(FICHIER, "r", encoding="utf-8") as f:
+            messages = json.load(f)
 
         messages.append(message)
         with open(FICHIER, "w", encoding="utf-8") as f:
