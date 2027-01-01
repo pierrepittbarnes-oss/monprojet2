@@ -60,7 +60,7 @@ def messagerie():
         }]
 enregistrer_message(messages[-1])
         
-        with open(fichier, "w", encoding="utf-8") as f:
+        with open(FICHIER, "w", encoding="utf-8") as f:
             json.dump(messages, f, indent=4, ensure_ascii=False)
             print("Message enregistre :", expediteur, "_>", destinataire, "|", message, "|", messages[-1]["date"])
         return "Message enregistre"
