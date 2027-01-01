@@ -24,12 +24,12 @@ def enregistrer_message(message):
     conn.commit()
     return "Message enregistré"
 
-    if os.path.exists(FICHIER):
-        with open(FICHIER, "r", encoding="utf-8") as f:
+    if os.path.exists(fichier):
+        with open(fichier, "r", encoding="utf-8") as f:
             messages = json.load(f)
 
         messages.append(message)
-        with open(FICHIER, "w", encoding="utf-8") as f:
+        with open(fichier, "w", encoding="utf-8") as f:
             json.dump(messages, f, ensure_ascii=False, indent=4)
 app = Flask(__name__) 
 dossier = Path(__file__).parent
