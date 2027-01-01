@@ -13,10 +13,8 @@ from datetime import datetime
 def enregistrer_message(message):
     with conn.cursor() as cur:
         cur.execute("""
-            INSERT INTO messages
-            (expediteur, destinataire, message)
-
-            VALUES (%s, %s, %s)
+        INSERT INTO messages (expediteur, destinataire, message)
+        VALUES (%s, %s, %s)
         """, (
             message["expediteur"],
             message["destinataire"],
