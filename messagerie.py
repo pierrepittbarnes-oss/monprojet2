@@ -14,8 +14,7 @@ def enregistrer_message(message):
     with conn.cursor() as cur:
         cur.execute("""
         INSERT INTO messages (expediteur, destinataire, message)
-        VALUES (%s, %s, %s)
-        """, (
+        VALUES (%s, %s, %s)""", (
             message["expediteur"],
             message["destinataire"],
             message["message"]
