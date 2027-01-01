@@ -5,13 +5,13 @@ from psycopg2.extras import RealDictCursor
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
-DATABASE_URL = os.environ.get("DATABASE_URL")
+DATABASE_URL = os.environ.get("https://dashboard.render.com/d/dpg-dcq5fhd9el5s73ft99tg-a#:~:text=postgresql%3A//vapvap_user%3AXCvUp1iOPaOCWJhvf6hgdWee3Nq7J5go%40dpg%2Ddcq5fhd9el5s73ft99tg%2Da/vapvap")
 
 
 def get_connection():
     if not DATABASE_URL:
         raise RuntimeError("La variable DATABASE_URL n'est pas configuree sur Render.")
-    return psycopg2.connect(DATABASE_URL, sslmode="require")
+    return psycopg2.connect(https://dashboard.render.com/d/dpg-dcq5fhd9el5s73ft99tg-a#:~:text=postgresql%3A//vapvap_user%3AXCvUp1iOPaOCWJhvf6hgdWee3Nq7J5go%40dpg%2Ddcq5fhd9el5s73ft99tg%2Da/vapvap, sslmode="require")
 
 
 @app.route("/", methods=["GET"])
