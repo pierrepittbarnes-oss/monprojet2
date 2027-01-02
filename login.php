@@ -1,8 +1,6 @@
 <?php
 session_start();
 
-$conn = new
-PDO(getenv("VAPVAP_DATABASE_URL"));
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 $email = trim($_POST["email"] ?? "");
@@ -22,8 +20,6 @@ null,
 [PDO::ATTR_ERRMODE =>
 PDO::ERRMODE_EXCEPTION]);
 
-$email = $_POST['email'];
-$motdepasse = $_POST['motdepasse'];
 
 $stmt = $conn->prepare("SELECT * utilisateur WHERE email = :email And motdepasse =:motdepasse");
 
