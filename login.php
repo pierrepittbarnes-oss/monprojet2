@@ -21,7 +21,7 @@ null,
 PDO::ERRMODE_EXCEPTION]);
 
 
-$stmt = $conn->prepare("SELECT * utilisateur WHERE email = :email And motdepasse =:motdepasse");
+$stmt = $conn->prepare("SELECT FROM * utilisateur WHERE email = :email And motdepasse =:motdepasse");
 
 $stmt->execute([':email => $email, ':motdepasse' => $motdepasse]);
 $utilisateur = $stmt->fetch(PDO::FETCH_ASSOC);
