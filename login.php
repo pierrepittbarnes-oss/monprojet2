@@ -1,26 +1,33 @@
 <?php
 session_start();
 
-$fichier = "utilisateurs.json";
+$conn = new
+PDO(getenv("VAPVAP_DATABASE_URL"));
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
 $email = trim($_POST["email"] ?? "");
 $motdepasse = $_POST["motdepasse"] ?? "";
 
-$utilisateurs = json_decode(file_get_contents($fichier), true) ?? [];
+
 
 $connecte = false;
 
-foreach ($utilisateurs as $utilisateur) {
 
- if ($utilisateur['email'] == $email &&
-      password_verify($motdepasse, $utilisateur['motdepasse'])) {
+$conn = new PDO(
+     "pgsql:" .
+preg_replace('/^postgres(ql)?:\/\//',
+'',getenv("VAPVAP_DATABASE_URL)),
+null,
+null,
+[PDO::ATTR_ERRMODE =>
+PDO::ERRMODE_EXCEPTION]);
 
-$_SESSION['email'] = $email;
-        $connecte = true;
-        break;
-   }
- }
+$email = $_POST['email'];
+$motdepasse = $_POST['motdepasse'];
+
+$stmt = $conn->prepare("SELECT * utilisateur WHERE email = :email And motdepasse =:motdepasse");
+
+$stmt
 
  if ($connecte) {
     header("Location: home.php");
