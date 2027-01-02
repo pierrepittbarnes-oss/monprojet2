@@ -27,9 +27,10 @@ $motdepasse = $_POST['motdepasse'];
 
 $stmt = $conn->prepare("SELECT * utilisateur WHERE email = :email And motdepasse =:motdepasse");
 
-$stmt
+$stmt->execute([':email => $email, ':motdepasse' => $motdepasse]);
+$utilisateur = $stmt->fetch(PDO::FETCH_ASSOC);
 
- if ($connecte) {
+ if ($connecte) { 
     header("Location: home.php");
    exit;
 } else {
